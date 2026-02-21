@@ -18,9 +18,6 @@ A beautiful, responsive website for a vintage-themed cafe in Makarpura, Vadodara
 📱 Live Demo
 [View Live Website](https://charmicse-07.github.io/antique-cafe-website/)
 
-🖼️ Screenshots
-*Add screenshots here*
-
 👩‍💻 Created by
 Charmi Parmar
 
